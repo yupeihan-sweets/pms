@@ -1,0 +1,140 @@
+.calendar-view {
+  width: 100%;
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: #fff;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.calendar-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.calendar-date-title {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 16px;
+  min-width: 150px;
+}
+
+.calendar-grid {
+  flex: 1;
+  overflow: visible;
+  padding: 16px;
+  min-height: 500px;
+}
+
+.calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.weekday-cell {
+  padding: 8px;
+  text-align: center;
+  font-weight: 500;
+  background: #fafafa;
+  border: 1px solid #f0f0f0;
+  border-radius: 4px;
+}
+
+.calendar-week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.calendar-date-cell {
+  min-height: 120px;
+  height: 120px;
+  border: 1px solid #f0f0f0;
+  border-radius: 4px;
+  padding: 8px;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+.calendar-date-cell:hover {
+  border-color: #1890ff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.calendar-date-cell.today {
+  border-color: #1890ff;
+  background: #e6f7ff;
+}
+
+.calendar-date-cell.other-month {
+  opacity: 0.4;
+  background: #fafafa;
+}
+
+.date-number {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.date-orders {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11px;
+}
+
+.order-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px;
+}
+
+.order-label {
+  font-weight: 500;
+  color: #666;
+  margin-right: 2px;
+}
+
+.order-tag {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 2px;
+  color: #fff;
+  font-size: 11px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.order-tag:hover {
+  opacity: 0.8;
+}
+
+.date-add-btn {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.calendar-date-cell:hover .date-add-btn {
+  opacity: 1;
+}
